@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-luxury-black text-luxury-cream font-sans antialiased;
+  }
+
+  * {
+    @apply border-luxury-border;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-luxury-black;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-luxury-border rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-luxury-muted;
+  }
+
+  ::selection {
+    @apply bg-luxury-gold text-luxury-black;
+  }
+}
+
+@layer components {
+  .gold-divider {
+    @apply h-px bg-gradient-to-r from-transparent via-luxury-gold to-transparent;
+  }
+
+  .section-title {
+    @apply font-display text-4xl md:text-5xl font-light tracking-luxury text-luxury-cream;
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 hover:border-luxury-gold/50;
+  }
+
+  .input-luxury {
+    @apply w-full bg-luxury-surface border border-luxury-border text-luxury-cream
+           placeholder-luxury-muted px-4 py-3 text-sm font-light
+           focus:outline-none focus:border-luxury-gold transition-colors duration-200;
+  }
+
+  .nav-link {
+    @apply text-luxury-muted hover:text-luxury-cream text-xs tracking-widest
+           uppercase font-light transition-colors duration-200;
+  }
+
+  .nav-link-active {
+    @apply text-luxury-cream;
+  }
+}
